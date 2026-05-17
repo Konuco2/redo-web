@@ -1,0 +1,25 @@
+body {
+  background-color: lightblue;
+  font-family: Arial;
+  text-align: center;
+}
+
+nav {
+  background-color: blue;
+  padding: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+}
+
+.box {
+  background-color: white;
+  width: 300px;
+  margin: auto;
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 10px;
+}
